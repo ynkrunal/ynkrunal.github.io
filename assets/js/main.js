@@ -132,35 +132,24 @@
 
     var FAMILY_LABELS = {
       "languages": "Languages",
-      "data-ml": "Data & ML",
+      "data-ml": "Platforms",
       "engineering": "Engineering",
-      "bi-viz": "BI & Viz"
+      "bi-viz": "Healthcare & BI"
     };
     var PROJECTS = {
-      "ecommerce": { name: "E-Commerce Analysis System", url: "https://github.com/Krunal2003/ecommerce-analysis-system" },
-      "opioid": { name: "Opioid Pipeline Analysis", url: "https://github.com/Krunal2003/opioid-pipeline-analysis" },
-      "spam": { name: "SMS Spam Detection", url: "https://github.com/Krunal2003/SMS-Spam-Detection" },
-      "dbt311": { name: "NYC 311 dbt Pipeline", url: "https://github.com/Krunal2003/de-project-1-civic-311" },
-      "rl": { name: "RL: Mastering Atari Pong", url: "https://github.com/Krunal2003/RL-Pong-DQN-PPO-A2C" },
-      "btc": { name: "Bitcoin Price Predictor", url: "https://github.com/Krunal2003/bitcoin-price-predictor" }
+      "ecommerce": { name: "E-Commerce Analysis System", url: "https://github.com/ynkrunal/ecommerce-analysis-system" },
+      "opioid": { name: "Opioid Pipeline Analysis", url: "https://github.com/ynkrunal/opioid-pipeline-analysis" },
+      "spam": { name: "SMS Spam Detection", url: "https://github.com/ynkrunal/SMS-Spam-Detection" },
+      "dbt311": { name: "NYC 311 dbt Pipeline", url: "https://github.com/ynkrunal/de-project-1-civic-311" },
+      "rl": { name: "RL: Mastering Atari Pong", url: "https://github.com/ynkrunal/RL-Pong-DQN-PPO-A2C" },
+      "btc": { name: "Bitcoin Price Predictor", url: "https://github.com/ynkrunal/bitcoin-price-predictor" }
     };
     var BUILT_WITH = {
-      "Python": ["ecommerce", "opioid", "spam", "rl"],
+      "Python": ["opioid", "ecommerce"],
       "SQL": ["dbt311", "opioid"],
-      "Pandas": ["ecommerce", "opioid", "spam"],
-      "scikit-learn": ["ecommerce", "spam", "btc"],
-      "Random Forest": ["btc"],
-      "LLM evaluation": ["spam"],
-      "FastAPI": ["ecommerce"],
-      "React": ["ecommerce"],
       "Docker": ["ecommerce"],
       "dbt": ["dbt311"],
-      "Groq API": ["ecommerce"],
-      "ETL/ELT": ["dbt311", "opioid"],
-      "Data warehousing": ["dbt311"],
-      "Data cleaning": ["opioid", "spam"],
-      "Tableau": ["opioid"],
-      "Data visualization": ["opioid", "spam"]
+      "Tableau": ["opioid"]
     };
 
     var show = function (tile) {
